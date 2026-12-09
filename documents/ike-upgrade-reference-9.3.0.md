@@ -96,7 +96,7 @@ If system memory reservations are exceeded, disable hard eviction settings in th
 
 Before you start the software upgrade:
 
-1. Confirm that the kubelet configuration is applied and its rollout is complete. See [Enabling kubelet inhibitor with systemd](#enabling-kubelet-inhibitor-with-systemd).
+1. Confirm that the kubelet configuration is applied and its rollout is complete. See [Enabling kubelet inhibitor with systemd](https://github.com/Arctera/infoscale-kubernetes-enterprise/blob/IKE-9.3.0/documents/Enabling-kubelet-inhibitor-9.3.0.md)..
 2. If you missed the recommended 9.x kubelet configuration during deployment, apply it now.
 3. If you upgrade InfoScale from 8.x to 9.1.2, apply the additional required patch.
 4. Change the InfoScale cluster version to the latest version in the CR.
