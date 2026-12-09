@@ -209,6 +209,9 @@ For the supported platforms, see the supported platforms section of the release 
 
 Because the operand images come from a custom registry rather than Red Hat, confirm that the new OpenShift kernel already has a matching SDS image tag in your registry.
 
+Also run the preflight script in non-interactive mode before  to check if this kernel version is supported by InfoScale.
+
+
 **Step 1: Find the kernel of the new OpenShift version**
 
 ```bash
@@ -220,7 +223,6 @@ oc image info -a pull-secret.json -o json $(oc adm release info -a pull-secret.j
 ```
 
 Example output: `kernel-core-5.14.0-570.104.1.el9_6.x86_64`. The new kernel (`<new_kernel>`) is `5.14.0-570.104.1.el9_6.x86_64`, and `el9_6` means `rhel9.6`.
-Run the preflight script in non-interactive mode before you start the upgrade, fresh-install to check if this kernel version is supported by InfoScale.
 
 
 **Step 2: List the kernel tags in your registry**
