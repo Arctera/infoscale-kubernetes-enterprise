@@ -58,7 +58,7 @@ Run the preflight script in non-interactive mode before you start the upgrade:
 ./preflight-cli.sh --type upgrade --target-ike 9.3.0 --target-ocp 4.22.16 --all
 ```
 
-For installation, the full command reference, example output, and how to read the results, see the *Preflight guide for InfoScale upgrade and fresh install*.
+For installation, the full command reference, example output, and how to read the results, see the Preflight guide for InfoScale upgrade and fresh install](https://github.com/Arctera/infoscale-kubernetes-enterprise/blob/IKE-9.3.0/documents/preflight-guide-9.3.0.md)
 
 **Additional checks before an OCP-V upgrade**
 
