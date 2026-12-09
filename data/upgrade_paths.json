@@ -1,6 +1,14 @@
 {
   "ike_ocp_compatibility": [
     {
+      "ike": "9.3.0",
+      "ocp": {
+        "4.20": { "max": "4.20.45", "exceptions": [] },
+        "4.21": { "max": "4.21.39", "exceptions": [] },
+        "4.22": { "max": "4.22.18", "exceptions": [] }
+      }
+    },
+    {
       "ike": "8.0.400",
       "ocp": {
         "4.16": { "max": "4.16.55", "exceptions": [] },
@@ -65,7 +73,7 @@
         "4.19": { "max": "4.19.34", "exceptions": ["4.19.19"] },
         "4.20": { "max": "4.20.34", "exceptions": ["4.20.4"] },
         "4.21": { "max": "4.21.29", "exceptions": [] },
-        "4.22": { "max": "4.22.10",  "exceptions": [] }
+        "4.22": { "max": "4.22.22",  "exceptions": [] }
       }
     }
   ],
@@ -193,6 +201,10 @@
           {
             "version": "9.2.1",
             "supported": true
+          },
+          {
+            "version": "9.3.0",
+            "supported": true
           }
         ]
       },
@@ -206,6 +218,10 @@
           {
             "version": "9.2.1",
             "supported": true
+          },
+          {
+            "version": "9.3.0",
+            "supported": true
           }
         ]
       },
@@ -214,6 +230,19 @@
         "to": [
           {
             "version": "9.2.1",
+            "supported": true
+          },
+          {
+            "version": "9.3.0",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "from": "9.2.1",
+        "to": [
+          {
+            "version": "9.3.0",
             "supported": true
           }
         ]
