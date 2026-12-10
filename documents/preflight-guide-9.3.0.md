@@ -15,9 +15,7 @@ Run preflight checks before an InfoScale upgrade or fresh installation to find p
 
 ## Downloading the preflight tool
 
-The preflight tool is available at:
-
-<[https://github.com/Arctera/infoscale-kubernetes-enterprise/tree/IKE-9.3.0/scripts/preflight-9.3.0](https://github.com/Arctera/infoscale-kubernetes-enterprise/tree/IKE-9.3.0/scripts/preflight-9.3.0)>
+The preflight tool is available at: [Preflight tool] (https://github.com/Arctera/infoscale-kubernetes-enterprise/tree/IKE-9.3.0/scripts/preflight)
 
 Choose the option that best fits your environment. This is a public repository, so no token or authentication is required.
 
